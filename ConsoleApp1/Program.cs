@@ -29,3 +29,7 @@ catch
 {
     Console.WriteLine("Man nemidonam chi kar kardi vali ghati kardam🤯");
 }
+finally
+{
+    Console.WriteLine("khasteh nabashi😉");
+}
